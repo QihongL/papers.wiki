@@ -1,1 +1,145 @@
-temp 
+Welcome to the hippocampus wiki!
+
+Here're some papers about...
+
+1. **Episodic future simulation** 
+
+- <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1263">The construction system of the brain</a> (Demis Hassabis, Eleanor A. Maguire, 2009)
+
+- <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
+
+- <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3815569/">Adaptive constructive processes and the future of memory</a>(Daniel L. Schacter, 2013)
+
+- hippocampus 
+    - <a href="http://www.pnas.org/content/104/5/1726.full">Patients with hippocampal amnesia cannot imagine new experiences</a> (Demis Hassabis et al., 2007)
+    - <a href="http://www.pnas.org/content/108/11/E39">Role of the hippocampus in imagination and future thinking</a> (Eleanor A. Maguire and Demis Hassabis, 2011)
+    - <a href="http://www.annualreviews.org/doi/full/10.1146/annurev.psych.60.110707.163508?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed">The Role of the Hippocampus in Prediction and Imagination</a>(Randy L. Buckner, 2010)
+    - <a href="https://www.nature.com/articles/nrn.2015.24.pdf">Anterior hippocampus: the anatomy of perception, imagination and episodic memory</a> (Zeidman & Maguire, 2015)
+    - <a href="https://pdfs.semanticscholar.org/6267/46c9881804bbcd592b43f75caa843d479e8e.pdf">Escaping the Past: Contributions of the Hippocampus to Future Thinking and Imagination</a> (Daniel L. Schacter, Donna Rose Addis, and Karl K. Szpunar, 2017)
+
+- DMN
+    - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a> (Daniel L. Schacter, Donna Rose Addis, 2009)
+    - <a href="http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-071013-014030?journalCode=neuro">The Brain's Default Mode Network</a> (Marcus E. Raichle, 2015)
+    - <a href="https://www.nature.com/articles/s41562-017-0244-9">The default network and the combination of cognitive processes that mediate self-generated thought</a> (Vadim Axelrod, Geraint Rees & Moshe Bar, 2017)
+
+- models
+    - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
+
+    - <a href="https://arxiv.org/pdf/1711.06761.pdf">Generation and Consolidation of Recollections for Efficient Deep Lifelong Learning</a>
+        - this is more similar to how I think about memory storage. I don't think we store indices for latent code though, I prefer a content addressable system 
+    - <a href="https://arxiv.org/abs/1705.10762">Generative Models of Visually Grounded Imagination</a>
+        - probably not a good neuro-cognitive model, but the computational detail might be informative... 
+
+
+2. **Cortical-hippocampal interaction**
+
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015)
+        - Hippocampus stores the key-values bindings and fills the "gaps" during prediction? 
+        - Cortical-hippocampus connectivity correlates with ISC 
+
+    - <a href="http://www.pnas.org/content/107/16/7550.short">Persistent schema-dependent hippocampal-neocortical connectivity during memory encoding and postencoding rest in humans</a> (Marlieke T. R. van Kesteren, Guillén Fernández, David G. Norris, and Erno J. Hermans, 2009)
+
+- models
+    - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> 
+        - might be a good perspective to consider cortical-hippocampus connectivity 
+    - <a href="https://arxiv.org/abs/1312.6115">Neuronal Synchrony in Complex-Valued Deep Networks</a>
+        - complex-valued units represent both firing rate + phase (controls synchronicity)
+
+- <a href="http://www.sciencedirect.com/science/article/pii/S0960982213006362">Interplay of Hippocampus and Prefrontal Cortex in Memory</a>
+
+
+3. **Episodic control and Schema**
+- <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a>
+- models 
+    - <a href="http://papers.nips.cc/paper/3311-hippocampal-contributions-to-control-the-third-way.pdf">Hippocampal Contributions to Control: The Third Way</a>
+    - <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
+    - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
+    - <a href="http://psycnet.apa.org/record/2004-12248-005">Doing Without Schema Hierarchies: A Recurrent Connectionist Approach to Normal and Impaired Routine Sequential Action</a>
+
+
+4. **Complementary Learning Systems**
+
+    - <a href="https://web.stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf">Why There Are Complementary Learning Systems in the Hippocampus and Neocortex</a> (McClelland, et al., 1995)
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/modeling-hippocampal-and-neocortical-contributions-to-recognition-memory.pdf">Modeling Hippocampal and Neocortical Contributions to Recognition Memory: A CLS Approach</a> (Norman and O’Reilly, 2003)
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/methods-for-reducing-interference-in-the-complementary-learning-systems-model.pdf">Methods for reducing interference in the CLS model: Oscillating inhibition and autonomous memory rehearsal</a> (Norman, et al, 2005)
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/how-hippocampus-and-cortex-contribute-to-recognition-memory.pdf">How Hippocampus and Cortex Contribute to Recognition Memory: Revisiting CLS</a> (Norman, 2010)
+    - <a href="http://rstb.royalsocietypublishing.org/content/372/1711/20160049.long">Complementary learning systems within the hippocampus</a> (Schapiro, et al., 2016)
+
+- review 
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/hippocampal-and-neocortical-contributions-to-memory.pdf">Hippocampal and neocortical contributions to memory: advances in the CLS framework</a>(O’Reilly and Norman, 2003)
+    - <a href="http://onlinelibrary.wiley.com/doi/10.1111/j.1551-6709.2011.01214.x/epdf">Complementary Learning Systems</a> (O’Reilly, et al., 2014)
+    - <a href="http://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(16)30043-2.pdf">What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated</a> (Kumaran, et al., 2016)
+
+
+
+
+5. **Other stuff**
+- <a href="http://journals.sagepub.com/doi/abs/10.1111/j.1467-9280.1991.tb00174.x">Reflections of the Environment in Memory</a> (John R. Anderson, Lael J. Schooler, 1991): Recently seen items are more likely to show up in recent future. This kind of environmental statistics might impose a soft constraint to the human memory system.
+- <a href="https://arxiv.org/abs/1610.06258">Using Fast Weights to Attend to the Recent Past</a>
+    - equip an RNN with fast associative memory by doing outer product learning 
+    - simulation 1 is an elegant version of the role-filler binding problem 
+    - can we generalize this mechanism beyond "recent past"? 
+
+- Catastrophic Interference
+    - <a href="http://www.pnas.org/content/114/13/3521.full.pdf">Overcoming catastrophic forgetting in neural networks</a> [<a href="https://github.com/ariseff/overcoming-catastrophic">code</a>]
+    - <a href="http://www.sciencedirect.com/science/article/pii/S0079742108605368">Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem</a>
+    - <a href="http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0105619&type=printable">Overcoming Catastrophic Interference in Connectionist Networks Using Gram-Schmidt Orthogonalization</a>
+
+- Space
+    - <a href="http://www.readcube.com/articles/10.1038/nn.4650">The hippocampus as a predictive map</a>
+
+- remapping
+    - <a href="http://www.sciencedirect.com/science/article/pii/S0166223608001677?via%3Dihub">Understanding memory through hippocampal remapping</a>
+        - could be related to "schema remapping"
+
+- grid cell
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5407855/pdf/elife-17086.pdf">A map of abstract relational knowledge in the human hippocampal–entorhinal cortex</a> 
+        - can we view neural representations of high-level stuff as a more complicated version of location representation? is there an underlying general principle for neural representation? 
+
+- attractor dynamics
+    - <a href="https://pdfs.semanticscholar.org/076c/6a46b49e3c168c51dc33afd184f76107ad99.pdf">Attractor dynamics in feedforward neural networks</a>
+
+- retrieval-induced forgetting model 
+    - <a href="https://pdfs.semanticscholar.org/f0e3/d8938f6043bdf7291f0de8d4f3094d1e0a98.pdf">A Neural Network Model of Retrieval-Induced Forgetting</a>
+
+- event perception model 
+    - <a href="http://cseweb.ucsd.edu/~gary/cs200/w17/elman_1_27.pdf">A Model of Event Knowledge</a>
+
+6. **Some classic papers**
+- <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
+- <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
+- <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:6%3C608::AID-HIPO3%3E3.0.CO;2-7/epdf">Functional Differentiation in the Hippocampus</a>
+- <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:3%3C198::AID-HIPO2%3E3.0.CO;2-G/epdf">Episodic and Declarative Memory:Role of the Hippocampus</a>
+- <a href="http://www.cognitivemap.net/HCMpdf/HCMComplete.pdf">The hippocampus as a cognitive map</a>
+
+7. **Some models** 
+
+- <a href="http://www1.icsi.berkeley.edu/~shastri/psfiles/NC01Hippo.pdf">A computational model of episodic memory formation in the hippocampal system</a>
+
+- <a href="http://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(03)00105-0.pdf">Computational models of the hippocampal region: linking incremental learning and episodic memory</a>
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1626443/pdf/nihms13009.pdf">Implications for Prediction of Risk for Alzheimer’s Disease in Non-demented Elderly</a>
+
+- <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3824291/pdf/fncom-07-00161.pdf">A computational model for preplay in the hippocampus</a>
+
+- <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3939443/pdf/fnbeh-08-00062.pdf">Computational modeling and analysis of hippocampal-prefrontal information coding during a spatial decision-making task</a>
+
+8. **Some people**
+
+- <a href="http://www.memorylab.org/page/publications/">Donna Rose Addis</a>
+
+- <a href="http://www.danielapalombo.ca/publications/">Daniela Palombo</a>
+
+- <a href="https://www.bumc.bu.edu/busm/profile/mieke-verfaellie/">Mieke H. Verfaellie</a>
+
+- <a href="https://scholar.google.com/citations?hl=en&user=BvqvoSgAAAAJ&view_op=list_works&sortby=pubdate">Daniel L. Schacter</a>
+
+- <a href="http://www.felipedebrigard.com/publications.html">De Brigard</a>
+    - hippocampus is more strongly engaged when thinking about unlikely vs. likely counterfactual scenarios
+    - the role of counterfactual thinking in anxiety (i.e., anxious people entertain an unusually large number of counterfactuals, and he is trying to figure out why)
+    - <a href="http://people.duke.edu/~fd13/De_Brigard_etal_2013_NSY.pdf">Remembering what could have happened: Neural correlates of episodic counterfactual thinking</a>
+    - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.20695/epdf">Foreseeing the Future: Occurrence Probability of Imagined Future Events Modulates Hippocampal Activation</a>
+
+- <a href="http://ski.clps.brown.edu/">Michael J. Frank</a>
+
+- <a href="http://www.cog.brown.edu/research/badrelab/research.html">David Badre</a>
+
