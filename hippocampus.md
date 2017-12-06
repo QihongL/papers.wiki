@@ -1,5 +1,3 @@
-Welcome to the hippocampus wiki!
-
 Here're some papers about...
 
 1. **Episodic future simulation** 
