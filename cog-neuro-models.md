@@ -11,7 +11,28 @@ Vision and visual representation:
 
 - <a href="http://www.pnas.org/content/111/23/8619.abstract">Performance-optimized hierarchical models predict neural responses in higher visual cortex</a> (Daniel L. K. Yamins, Ha Hong, Charles F. Cadieu, Ethan A. Solomon, Darren Seibert, and James J. DiCarlo, 2014)
 
+- <a href="http://web.stanford.edu/group/pdplab/ncpw15/background-papers/Kriegeskorte15AnnRev.pdf">Deep Neural Networks: A New Framework for Modeling Biological Vision and Brain Information Processing</a> (Nikolaus Kriegeskorte, 2015)
 
-brain imaging:  
+- <a href="https://www.biorxiv.org/content/biorxiv/early/2017/05/04/133504.full.pdf">https://www.biorxiv.org/content/early/2017/05/04/133504</a> (Tim C Kietzmann , Patrick McClure , & Nikolaus Kriegeskorte, 2017)
+
+
+Knowledge, concept, and semantics: 
+
+- <a href="http://cbc.upf.edu/sites/default/files/activities/nrn.2016.150.pdf">The neural and computational bases of semantic cognition</a> (Matthew A. Lambon Ralph, Elizabeth Jefferies, Karalyn Patterson, and Timothy T. Rogers, 2017)
+
+
+
+Reading: 
+
+- <a href="http://www.cnbc.cmu.edu/~plaut/papers/pdf/PlautETAL96PsyRev.wordReading.pdf">Understanding normal and impaired word reading: Computational principles in quasi-regular domains.</a> (Plaut, D. C., McClelland, J. L., Seidenberg, M. S., and Patterson, K., 1996)
+
+
+Working memory: 
+
+-<a href="https://web.archive.org/web/20100612143155/http://concepts.psych.wisc.edu/Classes/711/Applications/BotvinickPlautINPRESS.pdf">Short-term memory for serial order: A recurrent neural network model</a> (Botvinick and Plaut, 2006)
+
+
+
+Brain imaging: 
 
 - <a href="http://www.tandfonline.com/doi/full/10.1080/23273798.2014.994010">Connecting functional brain imaging and Parallel Distributed Processing</a> (Christopher R. Cox, Mark S. Seidenberg & Timothy T. Rogers, 2014)
