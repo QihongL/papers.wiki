@@ -27,6 +27,9 @@ Here're some papers about...
         - this is more similar to how I think about memory storage. I don't think we store indices for latent code though, I prefer a content addressable system 
     - <a href="https://arxiv.org/abs/1705.10762">Generative Models of Visually Grounded Imagination</a>
         - probably not a good neuro-cognitive model, but the computational detail might be informative... 
+    - <a href="https://arxiv.org/abs/1511.09249">On Learning to Think</a> (Juergen Schmidhuber, 2015) 
+    - <a href="https://arxiv.org/abs/1705.02670">Metacontrol for Adaptive Imagination-Based Optimization</a> (Jessica B. Hamrick, et al., 2017)
+    - <a href="https://arxiv.org/abs/1707.06170">Learning model-based planning from scratch</a> (Razvan Pascanu, et al., 2017) 
 
 
 2. **Cortical-hippocampal interaction**
