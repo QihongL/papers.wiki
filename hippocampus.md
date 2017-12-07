@@ -25,6 +25,9 @@ Here're some papers about...
 
     - <a href="https://arxiv.org/pdf/1711.06761.pdf">Generation and Consolidation of Recollections for Efficient Deep Lifelong Learning</a>
         - this is more similar to how I think about memory storage. I don't think we store indices for latent code though, I prefer a content addressable system 
+    - <a href="http://papers.nips.cc/paper/6892-continual-learning-with-deep-generative-replay.pdf">Continual Learning with Deep Generative Replay</a> (Shin, et al., 2017)
+
+
     - <a href="https://arxiv.org/abs/1705.10762">Generative Models of Visually Grounded Imagination</a>
         - probably not a good neuro-cognitive model, but the computational detail might be informative... 
     - <a href="https://arxiv.org/abs/1511.09249">On Learning to Think</a> (Juergen Schmidhuber, 2015) 
