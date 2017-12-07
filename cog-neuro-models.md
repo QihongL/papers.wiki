@@ -37,7 +37,7 @@ Reading:
 
 Memory and learning: 
 
--<a href="https://web.archive.org/web/20100612143155/http://concepts.psych.wisc.edu/Classes/711/Applications/BotvinickPlautINPRESS.pdf">Short-term memory for serial order: A recurrent neural network model</a> (Botvinick and Plaut, 2006)
+- <a href="https://web.archive.org/web/20100612143155/http://concepts.psych.wisc.edu/Classes/711/Applications/BotvinickPlautINPRESS.pdf">Short-term memory for serial order: A recurrent neural network model</a> (Botvinick and Plaut, 2006)
 
 - <a href="http://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(16)30043-2.pdf">What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated</a> (Kumaran, et al., 2016)
 
