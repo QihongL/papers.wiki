@@ -6,6 +6,7 @@ General intro:
 - <a href="https://arxiv.org/abs/1604.00289">Building Machines That Learn and Think Like People</a> (Brenden M. Lake, Tomer D. Ullman, Joshua B. Tenenbaum, Samuel J. Gershman, 2016)
 
 
+
 Vision and visual representation: 
 - <a href="https://courses.cs.washington.edu/courses/cse528/11sp/Olshausen-nature-paper.pdf">Emergence of simple cell</a> (Olshausen and Field, 1996)
 
@@ -16,20 +17,32 @@ Vision and visual representation:
 - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/05/04/133504.full.pdf">https://www.biorxiv.org/content/early/2017/05/04/133504</a> (Tim C Kietzmann , Patrick McClure , & Nikolaus Kriegeskorte, 2017)
 
 
+
 Knowledge, concept, and semantics: 
+
+- <a href="https://pdfs.semanticscholar.org/ee53/d5838f116f44833a89d90c13a724cd83ec52.pdf">The structure and deterioration of semantic memory: A neuropsychological and computational investigation</a> (Rogers, et al., 2014)
 
 - <a href="http://cbc.upf.edu/sites/default/files/activities/nrn.2016.150.pdf">The neural and computational bases of semantic cognition</a> (Matthew A. Lambon Ralph, Elizabeth Jefferies, Karalyn Patterson, and Timothy T. Rogers, 2017)
 
 - <a href="https://cims.nyu.edu/~brenden/LakeEtAl2015Science.pdf">Human-level concept learning through probabilistic program induction</a> (Brenden M. Lake, Ruslan Salakhutdinov, Joshua B. Tenenbaum, 2015)
+
+
 
 Reading: 
 
 - <a href="http://www.cnbc.cmu.edu/~plaut/papers/pdf/PlautETAL96PsyRev.wordReading.pdf">Understanding normal and impaired word reading: Computational principles in quasi-regular domains.</a> (Plaut, D. C., McClelland, J. L., Seidenberg, M. S., and Patterson, K., 1996)
 
 
+
+
 Working memory: 
 
 -<a href="https://web.archive.org/web/20100612143155/http://concepts.psych.wisc.edu/Classes/711/Applications/BotvinickPlautINPRESS.pdf">Short-term memory for serial order: A recurrent neural network model</a> (Botvinick and Plaut, 2006)
+
+
+
+Cognitive Control: 
+- <a href="https://pdfs.semanticscholar.org/05b1/99fc0e63bc3a7975f9112b79fa0d21bd3161.pdf">Conflict Monitoring and Cognitive Control</a> (Botvinick MM, Braver TS, Barch DM, Carter CS, Cohen JD., 2001)
 
 
 
