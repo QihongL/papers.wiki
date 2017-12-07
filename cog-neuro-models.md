@@ -20,7 +20,7 @@ Knowledge, concept, and semantics:
 
 - <a href="http://cbc.upf.edu/sites/default/files/activities/nrn.2016.150.pdf">The neural and computational bases of semantic cognition</a> (Matthew A. Lambon Ralph, Elizabeth Jefferies, Karalyn Patterson, and Timothy T. Rogers, 2017)
 
-
+- <a href="https://cims.nyu.edu/~brenden/LakeEtAl2015Science.pdf">Human-level concept learning through probabilistic program induction</a> (Brenden M. Lake, Ruslan Salakhutdinov, Joshua B. Tenenbaum, 2015)
 
 Reading: 
 
