@@ -111,6 +111,7 @@ Here're some papers about...
 
 - false memory model
     - <a href="http://www.ou.edu/memorylab/pdfs/KimballSmithKahana2007ThefSAMmodelOfFalseRecall.pdf">The fSAM Model of False Recall</a> (Kimball, et al., 2007) 
+    - <a href="https://joelkuiper.eu/assets/false-memory.pdf">Are all declarative memories false memories?</a>
 
 - multimodal generative model 
     - <a href="https://arxiv.org/pdf/1605.05396.pdf">Generative Adversarial Text to Image Synthesis</a>
