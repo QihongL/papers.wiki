@@ -112,6 +112,9 @@ Here're some papers about...
 - false memory model
     - <a href="http://www.ou.edu/memorylab/pdfs/KimballSmithKahana2007ThefSAMmodelOfFalseRecall.pdf">The fSAM Model of False Recall</a> (Kimball, et al., 2007) 
 
+- multimodal generative model 
+    - <a href="https://arxiv.org/pdf/1605.05396.pdf">Generative Adversarial Text to Image Synthesis</a>
+
 6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
