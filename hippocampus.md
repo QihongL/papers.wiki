@@ -109,6 +109,9 @@ Here're some papers about...
 - event perception model 
     - <a href="http://cseweb.ucsd.edu/~gary/cs200/w17/elman_1_27.pdf">A Model of Event Knowledge</a>
 
+- false memory model
+    - <a href="http://www.ou.edu/memorylab/pdfs/KimballSmithKahana2007ThefSAMmodelOfFalseRecall.pdf">The fSAM Model of False Recall</a> (Kimball, et al., 2007) 
+
 6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
