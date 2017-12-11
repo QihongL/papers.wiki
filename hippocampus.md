@@ -132,7 +132,7 @@ Here're some papers about...
         - more about the neural latent space of faces 
 
     - <a href="http://gallantlab.org/_downloads/2011a.Nishimoto.etal.pdf">Reconstructing Visual Experiences from Brain Activity Evoked by Natural Movies</a> (Nishimoto et al., 2011) 
-        - decode neural latent space for dynamic stimuli is also possible... <href ="http://gallantlab.org/index.php/publications/nishimoto-et-al-2011/">more info</a>
+        - decode neural latent space for dynamic stimuli is also possible... <a href ="http://gallantlab.org/index.php/publications/nishimoto-et-al-2011/">more info</a>
     - <a href="https://www.frontiersin.org/articles/10.3389/fnsys.2016.00081/full">Decoding the Semantic Content of Natural Movies from Human Brain Activity</a> (Huth et al., 2016) 
 
 
