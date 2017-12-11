@@ -126,8 +126,9 @@ Here're some papers about...
     - <a href="http://www.cell.com/cell/abstract/S0092-8674(17)30538-Xhttp://www.cell.com/cell/abstract/S0092-8674(17)30538-X">The Code for Facial Identity in the Primate Brain</a> (Chang and Tsao, 2017)
         - IT has neurons that represent PCA-like latent representation of faces (aka eigenfaces)
     - <a href="https://arxiv.org/pdf/1705.07109.pdf">Deep adversarial neural decoding</a> (Güçlütürk, 2017)
-        - would be interesting to know the latent space distribution (VAE might be easier to analyze) 
-
+        - would be interesting to know the latent space distribution (non-GANs , such as RBM, conv VAEs, or just standard AE, might be easier to understand?) 
+    - <a href="http://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1005604&type=printable">Adjudicating between face-coding models with individual-face fMRI responses</a> (Carlin andd Kriegeskorte, 2017)
+        - more about the neural latent space of faces 
 
 
 6. **Some classic papers**
