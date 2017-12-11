@@ -20,6 +20,12 @@ Here're some papers about...
     - <a href="http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-071013-014030?journalCode=neuro">The Brain's Default Mode Network</a> (Marcus E. Raichle, 2015)
     - <a href="https://www.nature.com/articles/s41562-017-0244-9">The default network and the combination of cognitive processes that mediate self-generated thought</a> (Vadim Axelrod, Geraint Rees & Moshe Bar, 2017)
 
+- compare past vs future: 
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1894691/pdf/nihms20111.pdf">Remembering the past and imagining the future: common and distinct neural substrates during event construction and elaboration</a> (Addis et al., 2007)
+        - Similar univariate activity for past and future event elaboration
+    - <a href="https://ac.els-cdn.com/S0028393208004223/1-s2.0-S0028393208004223-main.pdf?_tid=de17f830-de91-11e7-b0bc-00000aab0f6b&acdnat=1513010554_44d45173c589f427dd70d35f3c04d2ac">Constructive episodic simulation of the future and the past: Distinct subsystems of a core brain network mediate imagining and remembering</a> (Addis et al., 2009)
+        - Different univariate activity for recall and future event simulation... 
+
 - models
     - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
 
