@@ -122,6 +122,14 @@ Here're some papers about...
 - multimodal generative model 
     - <a href="https://arxiv.org/pdf/1605.05396.pdf">Generative Adversarial Text to Image Synthesis</a>
 
+- latent space representation
+    - <a href="http://www.cell.com/cell/abstract/S0092-8674(17)30538-Xhttp://www.cell.com/cell/abstract/S0092-8674(17)30538-X">The Code for Facial Identity in the Primate Brain</a> (Chang and Tsao, 2017)
+        - IT has neurons that represent PCA-like latent representation of faces (aka eigenfaces)
+    - <a href="https://arxiv.org/pdf/1705.07109.pdf">Deep adversarial neural decoding</a> (Güçlütürk, 2017)
+        - would be interesting to know the latent space distribution (VAE might be easier to analyze) 
+
+
+
 6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
