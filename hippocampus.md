@@ -144,6 +144,13 @@ Here're some papers about...
     - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.20933/abstract">Evidence for area CA1 as a match/mismatch detector: A high-resolution fMRI study of the human hippocampus</a> (Katherine Duncan, Nicholas Ketz, Souheil J. Inati, Lila Davachi, 2011)
     - <a href="https://clm.utexas.edu/preston/wp-content/uploads/2014/06/chen_etal_learnmemory_2011.pdf">Associative retrieval processes in the human medial temporal lobe: hippocampal retrieval success and CA1 mismatch detection</a> (J Chen, RK Olsen, AR Preston, GH Glover, AD Wagner, 2011)
 
+- experience sampling 
+    - <a href="https://www.ncbi.nlm.nih.gov/pubmed/3655778">Validity and reliability of the Experience-Sampling Method </a>(Csikszentmihalyi M, Larson R., 1987)
+    - <a href="http://www.pnas.org/content/106/21/8719.abstract">Experience sampling during fMRI reveals default network and executive system contributions to mind wandering</a> (Christoff et al., 2009)
+    - <a href="http://www.pnas.org/content/112/35/11078.full">Validity and reliability of the Experience-Sampling Method</a> (Nielson et al., 2015)
+
+
+
 
 6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
