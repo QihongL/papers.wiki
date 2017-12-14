@@ -122,17 +122,6 @@ Here're some papers about...
     - <a href="http://www.sciencedirect.com/science/article/pii/S0079742108605368">Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem</a>
     - <a href="http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0105619&type=printable">Overcoming Catastrophic Interference in Connectionist Networks Using Gram-Schmidt Orthogonalization</a>
 
-- Space
-    - <a href="http://www.readcube.com/articles/10.1038/nn.4650">The hippocampus as a predictive map</a>
-
-- remapping
-    - <a href="http://www.sciencedirect.com/science/article/pii/S0166223608001677?via%3Dihub">Understanding memory through hippocampal remapping</a>
-        - could be related to "schema remapping"
-
-- grid cell
-    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5407855/pdf/elife-17086.pdf">A map of abstract relational knowledge in the human hippocampal–entorhinal cortex</a> 
-        - can we view neural representations of high-level stuff as a more complicated version of location representation? is there an underlying general principle for neural representation? 
-
 - attractor dynamics
     - <a href="https://pdfs.semanticscholar.org/076c/6a46b49e3c168c51dc33afd184f76107ad99.pdf">Attractor dynamics in feedforward neural networks</a>
 
@@ -157,16 +146,31 @@ Here're some papers about...
     - <a href="http://www.pnas.org/content/112/35/11078.full">Validity and reliability of the Experience-Sampling Method</a> (Nielson et al., 2015)
 
 
+6. **Spatial representation**
 
 
-6. **Some classic papers**
+- Space
+    - <a href="http://www.readcube.com/articles/10.1038/nn.4650">The hippocampus as a predictive map</a>
+
+- remapping
+    - <a href="http://www.sciencedirect.com/science/article/pii/S0166223608001677?via%3Dihub">Understanding memory through hippocampal remapping</a>
+        - could be related to "schema remapping"
+
+- grid cell
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5407855/pdf/elife-17086.pdf">A map of abstract relational knowledge in the human hippocampal–entorhinal cortex</a> 
+        - can we view neural representations of high-level stuff as a more complicated version of location representation? is there an underlying general principle for neural representation? 
+
+
+
+7. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:6%3C608::AID-HIPO3%3E3.0.CO;2-7/epdf">Functional Differentiation in the Hippocampus</a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:3%3C198::AID-HIPO2%3E3.0.CO;2-G/epdf">Episodic and Declarative Memory:Role of the Hippocampus</a>
 - <a href="http://www.cognitivemap.net/HCMpdf/HCMComplete.pdf">The hippocampus as a cognitive map</a>
 
-7. **Some models** 
+
+8. **Some models** 
 
 - <a href="http://www1.icsi.berkeley.edu/~shastri/psfiles/NC01Hippo.pdf">A computational model of episodic memory formation in the hippocampal system</a>
 
@@ -177,7 +181,8 @@ Here're some papers about...
 
 - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3939443/pdf/fnbeh-08-00062.pdf">Computational modeling and analysis of hippocampal-prefrontal information coding during a spatial decision-making task</a>
 
-8. **Some people**
+
+9. **Some people**
 
 - <a href="https://lonnisuejohnson.wordpress.com/">Lonni Sue Johnson</a>
 
