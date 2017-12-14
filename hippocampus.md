@@ -74,13 +74,15 @@ Here're some papers about...
 
     - <a href="http://www.pnas.org/content/107/16/7550.short">Persistent schema-dependent hippocampal-neocortical connectivity during memory encoding and postencoding rest in humans</a> (Marlieke T. R. van Kesteren, Guillén Fernández, David G. Norris, and Erno J. Hermans, 2009)
 
+- <a href="http://www.sciencedirect.com/science/article/pii/S0960982213006362">Interplay of Hippocampus and Prefrontal Cortex in Memory</a> (Alison R. Preston and Howard Eichenbaum, 2014)
+
 - models
     - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> 
         - might be a good perspective to consider cortical-hippocampus connectivity 
     - <a href="https://arxiv.org/abs/1312.6115">Neuronal Synchrony in Complex-Valued Deep Networks</a>
         - complex-valued units represent both firing rate + phase (controls synchronicity)
 
-- <a href="http://www.sciencedirect.com/science/article/pii/S0960982213006362">Interplay of Hippocampus and Prefrontal Cortex in Memory</a>
+
 
 
 3. **Episodic control and Schema**
