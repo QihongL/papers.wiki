@@ -1,3 +1,5 @@
+Here're some intro level readings for people who are interested in computational modeling in cognitive neuroscience. This list is by no means comprehensive. I'm missing a lot of great works in the field. Let me know if you have good recommendations! 
+
 General intro: 
 - <a href="https://stanford.edu/~jlmcc/papers/PDP/Chapter1.pdf">The Appeal of Parallel Distributed Processing</a> (J. L. McClelland, D. E. Rumelhart, and G. E. Hinton, 1987)
 
