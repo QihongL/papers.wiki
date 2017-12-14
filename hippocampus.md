@@ -165,6 +165,8 @@ Here're some papers about...
 
 8. **Some people**
 
+- <a href="https://lonnisuejohnson.wordpress.com/">Lonni Sue Johnson</a>
+
 - <a href="http://www.memorylab.org/page/publications/">Donna Rose Addis</a>
 
 - <a href="http://www.danielapalombo.ca/publications/">Daniela Palombo</a>
