@@ -32,7 +32,7 @@ Here're some papers about...
 
 - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3815569/">Adaptive constructive processes and the future of memory</a>(Daniel L. Schacter, 2013)
 
-    - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a> (Daniel L. Schacter, Donna Rose Addis, 2009)
+- <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a> (Daniel L. Schacter, Donna Rose Addis, 2009)
 
 - hippocampus 
     - <a href="http://www.pnas.org/content/104/5/1726.full">Patients with hippocampal amnesia cannot imagine new experiences</a> (Demis Hassabis et al., 2007)
