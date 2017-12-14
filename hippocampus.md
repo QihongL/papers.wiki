@@ -136,6 +136,15 @@ Here're some papers about...
     - <a href="https://www.frontiersin.org/articles/10.3389/fnsys.2016.00081/full">Decoding the Semantic Content of Natural Movies from Human Brain Activity</a> (Huth et al., 2016) 
 
 
+- mismatch detection: 
+    - <a href="http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0040424">An Unexpected Sequence of Events: Mismatch Detection in the Human Hippocampus
+</a> (Dharshan Kumaran, Eleanor A Maguire, 2006)
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572808/pdf/ukmss-2712.pdf">Match-Mismatch Processes Underlie Human Hippocampal Responses to Associative Novelty</a> (Dharshan Kumaran, Eleanor A Maguire, 2007)
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2789241/">Distinct Memory Signatures in the Hippocampus: Intentional States Distinguish Match and Mismatch Enhancement Signals</a> (Katherine Duncan,Clayton Curtis, and Lila Davachi, 2009)
+    - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.20933/abstract">Evidence for area CA1 as a match/mismatch detector: A high-resolution fMRI study of the human hippocampus</a> (Katherine Duncan, Nicholas Ketz, Souheil J. Inati, Lila Davachi, 2011)
+    - <a href="https://clm.utexas.edu/preston/wp-content/uploads/2014/06/chen_etal_learnmemory_2011.pdf">Associative retrieval processes in the human medial temporal lobe: hippocampal retrieval success and CA1 mismatch detection</a> (J Chen, RK Olsen, AR Preston, GH Glover, AD Wagner, 2011)
+
+
 6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
