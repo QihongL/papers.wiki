@@ -23,6 +23,13 @@ Here're some papers about...
         - decode neural latent space for dynamic stimuli is also possible... <a href ="http://gallantlab.org/index.php/publications/nishimoto-et-al-2011/">more info</a>
     - <a href="https://www.frontiersin.org/articles/10.3389/fnsys.2016.00081/full">Decoding the Semantic Content of Natural Movies from Human Brain Activity</a> (Huth et al., 2016) 
 
+- <a href="http://eprints.whiterose.ac.uk/99260/1/Evans_Final_LM2014.pdf">Towards a new synthetic autobiographical memory</a>
+- <a href="http://eprints.whiterose.ac.uk/108449/1/Damianou_livingMachines15_FINAL.pdf">A top-down approach for a synthetic autobiographical memory system</a>
+- <a href="https://arxiv.org/pdf/1409.2287.pdf">Variational Inference for Uncertainty on the Inputs of Gaussian Process Models</a>
+- <a href="https://arxiv.org/pdf/1107.4985.pdf">Variational Gaussian Process Dynamical Systems</a>
+- <a href="https://arxiv.org/pdf/1511.06644.pdf">Recurrent Gaussian Processes</a>
+
+
 
 1. **Episodic future simulation** 
 
