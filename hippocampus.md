@@ -196,6 +196,24 @@ Here're some papers about...
 
 9. **Some people**
 
+- <a href="https://gilboalab.weebly.com/publications.html">AsafGilboa</a>
+
+http://www.sciencedirect.com/science/article/pii/S1364661317300864
+
+http://www.sciencedirect.com/science/article/pii/S0010945216302994
+
+http://www.sciencedirect.com/science/article/pii/S0028393216301518
+
+http://onlinelibrary.wiley.com/doi/10.1002/hipo.22353/full
+
+http://www.jneurosci.org/content/34/36/12057.short
+
+http://www.sciencedirect.com/science/article/pii/S0028393213003990
+
+http://www.jneurosci.org/content/29/15/4871.short
+
+https://academic.oup.com/brain/article/129/6/1399/299381
+
 - <a href="https://lonnisuejohnson.wordpress.com/">Lonni Sue Johnson</a>
 
 - <a href="http://www.memorylab.org/page/publications/">Donna Rose Addis</a>
