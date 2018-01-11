@@ -98,6 +98,8 @@ Here're some papers about...
 3. **Episodic control and Schema**
 - <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a>
 - models 
+    - <a href="https://web.stanford.edu/~jlmcc/papers/McClellandOF_JEPGRapidNeocorticalLearning.pdf">Incorporating Rapid Neocortical Learning of New Schema-Consistent Information Into Complementary Learning Systems Theory</a>
+        - when new information is schema consistent, rapid learning is possible with out catastrophic interference
     - <a href="http://papers.nips.cc/paper/3311-hippocampal-contributions-to-control-the-third-way.pdf">Hippocampal Contributions to Control: The Third Way</a>
     - <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
     - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
