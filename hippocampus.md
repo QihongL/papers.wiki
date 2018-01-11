@@ -54,6 +54,8 @@ Here're some papers about...
 
 - hippocampus 
     - <a href="http://www.pnas.org/content/104/5/1726.full">Patients with hippocampal amnesia cannot imagine new experiences</a> (Demis Hassabis et al., 2007)
+        - <a href="https://guilfordjournals.com/doi/pdfplus/10.1521/soco.20.5.353.21125">Memory and temporal experience: the effects of episodic memory loss on an amnesic patient’s ability to remember the past and imagine the future.</a>
+        - <a href="https://ac.els-cdn.com/S1053810096900021/1-s2.0-S1053810096900021-main.pdf?_tid=a3af9950-f70f-11e7-91fc-00000aacb362&acdnat=1515703400_e69ff48c61815dc060440e04692c4447">Medico-Psychological Study of a Memory Disorder</a>
     - <a href="http://www.pnas.org/content/108/11/E39">Role of the hippocampus in imagination and future thinking</a> (Eleanor A. Maguire and Demis Hassabis, 2011)
     - <a href="http://www.annualreviews.org/doi/full/10.1146/annurev.psych.60.110707.163508?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed">The Role of the Hippocampus in Prediction and Imagination</a>(Randy L. Buckner, 2010)
     - <a href="https://www.nature.com/articles/nrn.2015.24.pdf">Anterior hippocampus: the anatomy of perception, imagination and episodic memory</a> (Zeidman & Maguire, 2015)
