@@ -6,6 +6,11 @@ Here're some papers about...
     - <a href="https://ac.els-cdn.com/S1364661311001744/1-s2.0-S1364661311001744-main.pdf?_tid=304a85f4-f6e9-11e7-bb57-00000aab0f6b&acdnat=1515686886_9b4cd27ebc014ba26b8c847269c46cff">Memory distortion: an adaptive perspective</a>
     - <a href="http://www.annualreviews.org/doi/pdf/10.1146/annurev.psych.49.1.289">The cognitive neuroscience of constructive memory</a>
 
+- Confabulation
+    - <a href="http://psych.utoronto.ca/Neuropsychologylab/PDFch/The%20cognitive%20neuroscience%20of%20confabulat.pdf">The Cognitive Neuroscience of Confabulation: A Review and a Model</a>
+    - <a href="https://www.ncbi.nlm.nih.gov/pubmed/9226662">Strategic retrieval and the frontal lobes: evidence from confabulation and amnesia.</a>
+    - <a href="https://www.nature.com/articles/nn0799_677">Spontaneous confabulators fail to suppress currently irrelevant memory traces</a>
+
 - false memory model
     - <a href="http://www.ou.edu/memorylab/pdfs/KimballSmithKahana2007ThefSAMmodelOfFalseRecall.pdf">The fSAM Model of False Recall</a> (Kimball, et al., 2007) 
     - <a href="https://joelkuiper.eu/assets/false-memory.pdf">Are all declarative memories false memories?</a>
@@ -201,7 +206,7 @@ Here're some papers about...
 
 9. **Some people**
 
-- <a href="https://gilboalab.weebly.com/publications.html">AsafGilboa</a>
+- <a href="https://gilboalab.weebly.com/publications.html">Asaf Gilboa</a>
 
 http://www.sciencedirect.com/science/article/pii/S1364661317300864
 
