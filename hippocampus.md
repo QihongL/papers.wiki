@@ -8,8 +8,11 @@ Here're some papers about...
 
 - Confabulation
     - <a href="http://psych.utoronto.ca/Neuropsychologylab/PDFch/The%20cognitive%20neuroscience%20of%20confabulat.pdf">The Cognitive Neuroscience of Confabulation: A Review and a Model</a>
+        - the meta-analysis suggests vmPFC lesion causes Confabulation
     - <a href="https://www.ncbi.nlm.nih.gov/pubmed/9226662">Strategic retrieval and the frontal lobes: evidence from confabulation and amnesia.</a>
+        - give you some sense of what confabulated responses look like
     - <a href="https://www.nature.com/articles/nn0799_677">Spontaneous confabulators fail to suppress currently irrelevant memory traces</a>
+        - Confabulation is associated with bad performance on the "two-lists" study. 
 
 - false memory model
     - <a href="http://www.ou.edu/memorylab/pdfs/KimballSmithKahana2007ThefSAMmodelOfFalseRecall.pdf">The fSAM Model of False Recall</a> (Kimball, et al., 2007) 
