@@ -73,6 +73,9 @@ Here're some papers about...
         - Similar univariate activity for past and future event elaboration
     - <a href="https://ac.els-cdn.com/S0028393208004223/1-s2.0-S0028393208004223-main.pdf?_tid=de17f830-de91-11e7-b0bc-00000aab0f6b&acdnat=1513010554_44d45173c589f427dd70d35f3c04d2ac">Constructive episodic simulation of the future and the past: Distinct subsystems of a core brain network mediate imagining and remembering</a> (Addis et al., 2009)
         - Different univariate activity for recall and future event simulation... 
+    - <a href="http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069596&type=printable">Re-Imagining the Future: Repetition Decreases Hippocampal Involvement in Future Simulation</a>
+        - greater univariate hipp neural activity for future simulation might be explained by rep sup... 
+
 
 - models
     - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
