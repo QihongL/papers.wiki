@@ -5,6 +5,8 @@ Here're some papers about...
 - empirical
     - <a href="https://ac.els-cdn.com/S1364661311001744/1-s2.0-S1364661311001744-main.pdf?_tid=304a85f4-f6e9-11e7-bb57-00000aab0f6b&acdnat=1515686886_9b4cd27ebc014ba26b8c847269c46cff">Memory distortion: an adaptive perspective</a>
     - <a href="http://www.annualreviews.org/doi/pdf/10.1146/annurev.psych.49.1.289">The cognitive neuroscience of constructive memory</a>
+    - <a href="https://ac.els-cdn.com/0749596X92900302/1-s2.0-0749596X92900302-main.pdf?_tid=514e1658-fa2c-11e7-bcd6-00000aab0f26&acdnat=1516045571_b33cdaac03ad287c5bd89ab0fbaa16c5">Trace Synthesis in Cued Recall</a> (Leigh Nystrom & Jay McClelland, 1992)
+
 
 - Confabulation
     - <a href="http://psych.utoronto.ca/Neuropsychologylab/PDFch/The%20cognitive%20neuroscience%20of%20confabulat.pdf">The Cognitive Neuroscience of Confabulation: A Review and a Model</a>
