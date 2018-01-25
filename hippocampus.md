@@ -113,8 +113,27 @@ Here're some papers about...
 
 
 
-3. **Episodic control and Schema**
-- <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a>
+3. **Schema, Episodic control**
+- Review 
+    - <a href="https://www.sciencedirect.com/science/article/pii/S1364661317300864">Neurobiology of Schemas and Schema-Mediated Memory</a> (Asaf Gilboa & Hannah Marlatte, 2017)
+    - <a href="https://www.sciencedirect.com/science/article/pii/S0028393213003990">What is a memory schema? A historical perspective on current neuroscience literature</a> (Vanessa E.Ghosh, Asaf Gilboa, 2014)
+    - <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a>
+
+- Empirical 
+    - <a href="https://www.sciencedirect.com/science/article/pii/S0028393216301518">A boost of confidence: The role of the ventromedial prefrontal cortex in memory, decision-making, and schemas</a> (Melissa Hebscher & AsafGilboa, 2016)
+    - <a href="https://www.sciencedirect.com/science/article/pii/S0010945216302994">Ventromedial prefrontal cortex generates pre-stimulus theta coherence desynchronization: A schema instantiation hypothesis</a> (AsafGilboa & MorrisMoscovitch, 2017)
+    - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.22353/full">Neocortical catastrophic interference in healthy and amnesic adults: A paradoxical matter of time</a> (Maayan Merhav,Avi Karni,and Asaf Gilboa, 2014)
+
+    - <a href="http://www.jneurosci.org/content/34/36/12057.short">Schema Representation in Patients with Ventromedial PFC Lesions</a> (Vanessa E. Ghosh, Morris Moscovitch, Brenda Melo Colella and Asaf Gilboa, 2014)
+
+    - <a href="http://www.jneurosci.org/content/29/15/4871.short">Ventromedial Prefrontal Cortex Lesions Produce Early Functional Alterations during Remote Memory Retrieval</a> (Asaf Gilboa, Claude Alain, Yu He, Donald T. Stuss and Morris Moscovitch, 2009)
+    - <a href="https://academic.oup.com/brain/article/129/6/1399/299381">Mechanisms of spontaneous confabulations: a strategic retrieval account</a> (Asaf Gilboa, Claude Alain, Donald T. Stuss, Brenda Melo, Sarah Miller, Morris Moscovitch, 2006)
+
+
+
+
+
+
 - models 
     - <a href="https://web.stanford.edu/~jlmcc/papers/McClellandOF_JEPGRapidNeocorticalLearning.pdf">Incorporating Rapid Neocortical Learning of New Schema-Consistent Information Into Complementary Learning Systems Theory</a>
         - when new information is schema consistent, rapid learning is possible with out catastrophic interference
@@ -218,21 +237,6 @@ Here're some papers about...
 
 - <a href="https://gilboalab.weebly.com/publications.html">Asaf Gilboa</a>
 
-http://www.sciencedirect.com/science/article/pii/S1364661317300864
-
-http://www.sciencedirect.com/science/article/pii/S0010945216302994
-
-http://www.sciencedirect.com/science/article/pii/S0028393216301518
-
-http://onlinelibrary.wiley.com/doi/10.1002/hipo.22353/full
-
-http://www.jneurosci.org/content/34/36/12057.short
-
-http://www.sciencedirect.com/science/article/pii/S0028393213003990
-
-http://www.jneurosci.org/content/29/15/4871.short
-
-https://academic.oup.com/brain/article/129/6/1399/299381
 
 - <a href="https://lonnisuejohnson.wordpress.com/">Lonni Sue Johnson</a>
 
