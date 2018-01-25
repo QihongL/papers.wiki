@@ -117,9 +117,13 @@ Here're some papers about...
 - Review 
     - <a href="https://www.sciencedirect.com/science/article/pii/S1364661317300864">Neurobiology of Schemas and Schema-Mediated Memory</a> (Asaf Gilboa & Hannah Marlatte, 2017)
     - <a href="https://www.sciencedirect.com/science/article/pii/S0028393213003990">What is a memory schema? A historical perspective on current neuroscience literature</a> (Vanessa E.Ghosh, Asaf Gilboa, 2014)
-    - <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a>
 
 - Empirical 
+    - <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a> (Tse et al. 2007)
+        - <a href="http://science.sciencemag.org/content/333/6044/891">Schema-Dependent Gene Activation and Memory Encoding in Neocortex</a> (Tse et al. 2011)
+        - <a href="https://web.stanford.edu/~jlmcc/papers/McClellandOF_JEPGRapidNeocorticalLearning.pdf">Incorporating Rapid Neocortical Learning of New Schema-Consistent Information Into Complementary Learning Systems Theory</a> (McClelland 2013)
+            - when new information is schema consistent, rapid learning is possible with out catastrophic interference
+
     - <a href="https://www.sciencedirect.com/science/article/pii/S0028393216301518">A boost of confidence: The role of the ventromedial prefrontal cortex in memory, decision-making, and schemas</a> (Melissa Hebscher & AsafGilboa, 2016)
     - <a href="https://www.sciencedirect.com/science/article/pii/S0010945216302994">Ventromedial prefrontal cortex generates pre-stimulus theta coherence desynchronization: A schema instantiation hypothesis</a> (AsafGilboa & MorrisMoscovitch, 2017)
     - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.22353/full">Neocortical catastrophic interference in healthy and amnesic adults: A paradoxical matter of time</a> (Maayan Merhav,Avi Karni,and Asaf Gilboa, 2014)
@@ -130,13 +134,7 @@ Here're some papers about...
     - <a href="https://academic.oup.com/brain/article/129/6/1399/299381">Mechanisms of spontaneous confabulations: a strategic retrieval account</a> (Asaf Gilboa, Claude Alain, Donald T. Stuss, Brenda Melo, Sarah Miller, Morris Moscovitch, 2006)
 
 
-
-
-
-
 - models 
-    - <a href="https://web.stanford.edu/~jlmcc/papers/McClellandOF_JEPGRapidNeocorticalLearning.pdf">Incorporating Rapid Neocortical Learning of New Schema-Consistent Information Into Complementary Learning Systems Theory</a>
-        - when new information is schema consistent, rapid learning is possible with out catastrophic interference
     - <a href="http://papers.nips.cc/paper/3311-hippocampal-contributions-to-control-the-third-way.pdf">Hippocampal Contributions to Control: The Third Way</a>
     - <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
     - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
