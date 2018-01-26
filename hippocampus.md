@@ -11,11 +11,11 @@ Here're some papers about...
         - blend learned memories during recall
 
 - Confabulation
-    - <a href="http://psych.utoronto.ca/Neuropsychologylab/PDFch/The%20cognitive%20neuroscience%20of%20confabulat.pdf">The Cognitive Neuroscience of Confabulation: A Review and a Model</a>
+    - <a href="http://psych.utoronto.ca/Neuropsychologylab/PDFch/The%20cognitive%20neuroscience%20of%20confabulat.pdf">The Cognitive Neuroscience of Confabulation: A Review and a Model</a> (Asaf Gilboa, Morris Moscovitch, 2002) 
         - the meta-analysis suggests vmPFC lesion causes Confabulation
-    - <a href="https://www.ncbi.nlm.nih.gov/pubmed/9226662">Strategic retrieval and the frontal lobes: evidence from confabulation and amnesia.</a>
+    - <a href="https://www.ncbi.nlm.nih.gov/pubmed/9226662">Strategic retrieval and the frontal lobes: evidence from confabulation and amnesia</a> (Moscovitch M, Melo B, 1997)
         - give you some sense of what confabulated responses look like
-    - <a href="https://www.nature.com/articles/nn0799_677">Spontaneous confabulators fail to suppress currently irrelevant memory traces</a>
+    - <a href="https://www.nature.com/articles/nn0799_677">Spontaneous confabulators fail to suppress currently irrelevant memory traces</a> (Armin Schnider & Radek Ptak, 1999)
         - Confabulation is associated with bad performance on the "two-lists" study. 
 
 
