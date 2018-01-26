@@ -20,7 +20,7 @@ Here're some papers about...
 
 
 - latent space representation
-    - <a href="http://www.cell.com/cell/abstract/S0092-8674(17)30538-Xhttp://www.cell.com/cell/abstract/S0092-8674(17)30538-X">The Code for Facial Identity in the Primate Brain</a> (Chang and Tsao, 2017)
+    - <a href="http://www.cell.com/cell/abstract/S0092-8674(17)30538-X">The Code for Facial Identity in the Primate Brain</a> (Chang and Tsao, 2017)
         - IT has neurons that represent PCA-like latent representation of faces (aka eigenfaces)
     - <a href="https://arxiv.org/pdf/1705.07109.pdf">Deep adversarial neural decoding</a> (Güçlütürk, 2017)
         - decode neural latent space for static face stimuli 
