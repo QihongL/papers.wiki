@@ -1,12 +1,14 @@
 Here're some papers about... 
 
-0. **Generative models** 
+0. **Constructive memory** 
 
-- empirical
-    - <a href="https://ac.els-cdn.com/S1364661311001744/1-s2.0-S1364661311001744-main.pdf?_tid=304a85f4-f6e9-11e7-bb57-00000aab0f6b&acdnat=1515686886_9b4cd27ebc014ba26b8c847269c46cff">Memory distortion: an adaptive perspective</a>
-    - <a href="http://www.annualreviews.org/doi/pdf/10.1146/annurev.psych.49.1.289">The cognitive neuroscience of constructive memory</a>
+- review 
+    - <a href="https://ac.els-cdn.com/S1364661311001744/1-s2.0-S1364661311001744-main.pdf?_tid=304a85f4-f6e9-11e7-bb57-00000aab0f6b&acdnat=1515686886_9b4cd27ebc014ba26b8c847269c46cff">Memory distortion: an adaptive perspective</a> (Daniel L. Schacter, Scott A.Guerin, Peggy L.St. Jacques, 2011) 
+    - <a href="http://www.annualreviews.org/doi/pdf/10.1146/annurev.psych.49.1.289">The cognitive neuroscience of constructive memory</a> (Daniel L. Schacter, Kenneth A. Norman, and Wilma Koutstaal, 1998)
+
+- memory error
     - <a href="https://ac.els-cdn.com/0749596X92900302/1-s2.0-0749596X92900302-main.pdf?_tid=514e1658-fa2c-11e7-bcd6-00000aab0f26&acdnat=1516045571_b33cdaac03ad287c5bd89ab0fbaa16c5">Trace Synthesis in Cued Recall</a> (Leigh Nystrom & Jay McClelland, 1992)
-
+        - blend learned memories during recall
 
 - Confabulation
     - <a href="http://psych.utoronto.ca/Neuropsychologylab/PDFch/The%20cognitive%20neuroscience%20of%20confabulat.pdf">The Cognitive Neuroscience of Confabulation: A Review and a Model</a>
@@ -16,12 +18,6 @@ Here're some papers about...
     - <a href="https://www.nature.com/articles/nn0799_677">Spontaneous confabulators fail to suppress currently irrelevant memory traces</a>
         - Confabulation is associated with bad performance on the "two-lists" study. 
 
-- false memory model
-    - <a href="http://www.ou.edu/memorylab/pdfs/KimballSmithKahana2007ThefSAMmodelOfFalseRecall.pdf">The fSAM Model of False Recall</a> (Kimball, et al., 2007) 
-    - <a href="https://joelkuiper.eu/assets/false-memory.pdf">Are all declarative memories false memories?</a>
-
-- multimodal generative model 
-    - <a href="https://arxiv.org/pdf/1605.05396.pdf">Generative Adversarial Text to Image Synthesis</a>
 
 - latent space representation
     - <a href="http://www.cell.com/cell/abstract/S0092-8674(17)30538-Xhttp://www.cell.com/cell/abstract/S0092-8674(17)30538-X">The Code for Facial Identity in the Primate Brain</a> (Chang and Tsao, 2017)
@@ -36,11 +32,21 @@ Here're some papers about...
         - decode neural latent space for dynamic stimuli is also possible... <a href ="http://gallantlab.org/index.php/publications/nishimoto-et-al-2011/">more info</a>
     - <a href="https://www.frontiersin.org/articles/10.3389/fnsys.2016.00081/full">Decoding the Semantic Content of Natural Movies from Human Brain Activity</a> (Huth et al., 2016) 
 
-- <a href="http://eprints.whiterose.ac.uk/99260/1/Evans_Final_LM2014.pdf">Towards a new synthetic autobiographical memory</a>
-- <a href="http://eprints.whiterose.ac.uk/108449/1/Damianou_livingMachines15_FINAL.pdf">A top-down approach for a synthetic autobiographical memory system</a>
-- <a href="https://arxiv.org/pdf/1409.2287.pdf">Variational Inference for Uncertainty on the Inputs of Gaussian Process Models</a>
-- <a href="https://arxiv.org/pdf/1107.4985.pdf">Variational Gaussian Process Dynamical Systems</a>
-- <a href="https://arxiv.org/pdf/1511.06644.pdf">Recurrent Gaussian Processes</a>
+
+
+
+- model 
+    - false memory model
+        - <a href="http://www.ou.edu/memorylab/pdfs/KimballSmithKahana2007ThefSAMmodelOfFalseRecall.pdf">The fSAM Model of False Recall</a> (Kimball, et al., 2007) 
+        - <a href="https://joelkuiper.eu/assets/false-memory.pdf">Are all declarative memories false memories?</a>
+    - multimodal generative model 
+        - <a href="https://arxiv.org/pdf/1605.05396.pdf">Generative Adversarial Text to Image Synthesis</a>
+    - synthetic autobiographical memory
+        - <a href="http://eprints.whiterose.ac.uk/99260/1/Evans_Final_LM2014.pdf">Towards a new synthetic autobiographical memory</a>
+        - <a href="http://eprints.whiterose.ac.uk/108449/1/Damianou_livingMachines15_FINAL.pdf">A top-down approach for a synthetic autobiographical memory system</a>
+        - <a href="https://arxiv.org/pdf/1409.2287.pdf">Variational Inference for Uncertainty on the Inputs of Gaussian Process Models</a>
+        - <a href="https://arxiv.org/pdf/1107.4985.pdf">Variational Gaussian Process Dynamical Systems</a>
+        - <a href="https://arxiv.org/pdf/1511.06644.pdf">Recurrent Gaussian Processes</a>
 
 
 
