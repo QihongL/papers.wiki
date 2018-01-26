@@ -52,22 +52,27 @@ Here're some papers about...
 
 1. **Episodic future simulation** 
 
-- <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1263">The construction system of the brain</a> (Demis Hassabis, Eleanor A. Maguire, 2009)
+- review
 
-- <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
+    - <a href="https://www.nature.com/articles/nrn.2015.24.pdf">Anterior hippocampus: the anatomy of perception, imagination and episodic memory</a> (Zeidman & Maguire, 2015)
+    - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1263">The construction system of the brain</a> (Demis Hassabis, Eleanor A. Maguire, 2009)
 
-- <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3815569/">Adaptive constructive processes and the future of memory</a>(Daniel L. Schacter, 2013)
+    - <a href="https://pdfs.semanticscholar.org/6267/46c9881804bbcd592b43f75caa843d479e8e.pdf">Escaping the Past: Contributions of the Hippocampus to Future Thinking and Imagination</a> (Daniel L. Schacter, Donna Rose Addis, and Karl K. Szpunar, 2017)
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3815569/">Adaptive constructive processes and the future of memory</a>(Daniel L. Schacter, 2013)
+    - <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
+    - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a> (Daniel L. Schacter, Donna Rose Addis, 2009)
 
-- <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a> (Daniel L. Schacter, Donna Rose Addis, 2009)
+    - <a href="http://www.annualreviews.org/doi/full/10.1146/annurev.psych.60.110707.163508?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed">The Role of the Hippocampus in Prediction and Imagination</a>(Randy L. Buckner, 2010)
+        - the goal of having memory is to make predictions... 
+
+
 
 - hippocampus 
     - <a href="http://www.pnas.org/content/104/5/1726.full">Patients with hippocampal amnesia cannot imagine new experiences</a> (Demis Hassabis et al., 2007)
-        - <a href="https://guilfordjournals.com/doi/pdfplus/10.1521/soco.20.5.353.21125">Memory and temporal experience: the effects of episodic memory loss on an amnesic patient’s ability to remember the past and imagine the future.</a>
-        - <a href="https://ac.els-cdn.com/S1053810096900021/1-s2.0-S1053810096900021-main.pdf?_tid=a3af9950-f70f-11e7-91fc-00000aacb362&acdnat=1515703400_e69ff48c61815dc060440e04692c4447">Medico-Psychological Study of a Memory Disorder</a>
-    - <a href="http://www.pnas.org/content/108/11/E39">Role of the hippocampus in imagination and future thinking</a> (Eleanor A. Maguire and Demis Hassabis, 2011)
-    - <a href="http://www.annualreviews.org/doi/full/10.1146/annurev.psych.60.110707.163508?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed">The Role of the Hippocampus in Prediction and Imagination</a>(Randy L. Buckner, 2010)
-    - <a href="https://www.nature.com/articles/nrn.2015.24.pdf">Anterior hippocampus: the anatomy of perception, imagination and episodic memory</a> (Zeidman & Maguire, 2015)
-    - <a href="https://pdfs.semanticscholar.org/6267/46c9881804bbcd592b43f75caa843d479e8e.pdf">Escaping the Past: Contributions of the Hippocampus to Future Thinking and Imagination</a> (Daniel L. Schacter, Donna Rose Addis, and Karl K. Szpunar, 2017)
+        - <a href="http://www.pnas.org/content/108/11/E39">Role of the hippocampus in imagination and future thinking</a> (Eleanor A. Maguire and Demis Hassabis, 2011)
+    - <a href="https://guilfordjournals.com/doi/pdfplus/10.1521/soco.20.5.353.21125">Memory and temporal experience: the effects of episodic memory loss on an amnesic patient’s ability to remember the past and imagine the future</a> (Stanley B. Klein, Judith Loftus, John F. Kihlstrom, 2002)
+    - <a href="https://ac.els-cdn.com/S1053810096900021/1-s2.0-S1053810096900021-main.pdf?_tid=a3af9950-f70f-11e7-91fc-00000aacb362&acdnat=1515703400_e69ff48c61815dc060440e04692c4447">Medico-Psychological Study of a Memory Disorder</a> (KORSAKOFF, 1996) 
+
 
 - DMN
     - <a href="http://www.pnas.org/content/109/42/16800.abstract">Mental time travel and default-mode network functional connectivity in the developing brain</a> (Østby et al., 2012) [x]
@@ -126,7 +131,9 @@ Here're some papers about...
 
 - Empirical 
     - <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a> (Tse et al. 2007)
+        - if the incoming experience is schema consistent, one-shot leanring by rapid system consolidation can happen
         - <a href="http://science.sciencemag.org/content/333/6044/891">Schema-Dependent Gene Activation and Memory Encoding in Neocortex</a> (Tse et al. 2011)
+            - the above phenomenon is supported by neural plasiticity 
         - <a href="https://web.stanford.edu/~jlmcc/papers/McClellandOF_JEPGRapidNeocorticalLearning.pdf">Incorporating Rapid Neocortical Learning of New Schema-Consistent Information Into Complementary Learning Systems Theory</a> (McClelland 2013)
             - when new information is schema consistent, rapid learning is possible with out catastrophic interference
 
