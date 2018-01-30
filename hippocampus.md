@@ -88,7 +88,8 @@ Here're some papers about...
         - Different univariate activity for recall and future event simulation... 
     - <a href="http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0069596">Re-Imagining the Future: Repetition Decreases Hippocampal Involvement in Future Simulation</a>
         - greater univariate hipp neural activity for future simulation might be explained by rep sup... 
-
+    - <a href="https://www.ncbi.nlm.nih.gov/pubmed/15522635">Phenomenal characteristics associated with projecting oneself back into the past and forward into the future: influence of valence and temporal distance.</a> (D'Argembeau A, Van der Linden M. 2004)
+        - temporally close events (past and future) have more sensory/contextual detail, compared to distant events
 
 - models
     - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
