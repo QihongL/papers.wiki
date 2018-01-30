@@ -90,6 +90,10 @@ Here're some papers about...
         - greater univariate hipp neural activity for future simulation might be explained by rep sup... 
     - <a href="https://www.ncbi.nlm.nih.gov/pubmed/15522635">Phenomenal characteristics associated with projecting oneself back into the past and forward into the future: influence of valence and temporal distance.</a> (D'Argembeau A, Van der Linden M. 2004)
         - temporally close events (past and future) have more sensory/contextual detail, compared to distant events
+    - impaired episodic detail for both future and the past 
+        - <a href="https://www.ncbi.nlm.nih.gov/pubmed/18266503">Remembering the past and imagining the future in schizophrenia</a> (D'Argembeau A, Raffard S, Van der Linden M. 2008)
+        - <a href="https://www.ncbi.nlm.nih.gov/pubmed/18181789">Age-related changes in the episodic simulation of future events</a> (Addis DR, Wong AT, Schacter DL. 2008)
+
 
 - models
     - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
